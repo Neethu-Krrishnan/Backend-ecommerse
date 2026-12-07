@@ -13,6 +13,12 @@ const recommendationRouter = require('./routes/recommendationRoutes');
 const app = express();
 
 app.use(express.json());
+app.get('/', (req, res) => {
+    res.json({
+        success: true,
+        message: "E-commerce Backend API is running"
+    });
+});
 
 app.use('/api/v1/user', userRouter);
 app.use('/api/v1/product', productRouter);
